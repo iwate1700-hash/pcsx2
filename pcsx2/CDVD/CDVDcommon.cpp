@@ -128,7 +128,7 @@ static int FindDiskType(int mType)
 		cdvdTD td;
 
 		CDVD->getTD(0, &td);
-		if (td.lsn > 452849)
+		if (td.lsn > 0x7FFFFFFF)
 		{
 			iCDType = CDVD_TYPE_DETCTDVDS;
 		}
